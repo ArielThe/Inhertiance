@@ -34,12 +34,12 @@ class Program
 
     public void install()
     {
-        System.out.printf("Installing %s\n", this.getName());
+        System.out.printf("\nInstalling %s\n", this.getName());
     }
 
     public void run()
     {
-        System.out.printf("\nRunning %s\n", this.getName());
+        System.out.printf("Running %s\n", this.getName());
     }
 
 }
@@ -83,7 +83,7 @@ class Game extends Program
     @Override
     public void run()
     {
-        System.out.printf("\nRunning %s", this.getName());
+        System.out.printf("Running %s", this.getName());
         play();
     }
 }
@@ -114,7 +114,7 @@ class OnlineGame extends Game
     @Override
     public void run()
     {
-        System.out.printf("\nRunning %s", this.getName());
+        System.out.printf("Running %s", this.getName());
         connect();
 
     }
