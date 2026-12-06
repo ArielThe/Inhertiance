@@ -51,11 +51,6 @@ class Tool extends Program
     {
         super(name, size);
     }
-    @Override
-    public void run()
-    {
-        System.out.printf("\nRunning %s\n", this.getName());
-    }
 }
 
 class Game extends Program
@@ -88,7 +83,8 @@ class Game extends Program
     @Override
     public void run()
     {
-        System.out.printf("\nRunning %s\nPlaying %s\n", this.getName(), this.getName());
+        System.out.printf("\nRunning %s", this.getName());
+        play();
     }
 }
 
@@ -112,16 +108,14 @@ class OnlineGame extends Game
 
     public void connect()
     {
-        System.out.printf("\nConnecting %s to server\n", this.getName());
+        System.out.printf("\nConnecting %s to server", this.getName());
+        play();
     }
     @Override
     public void run()
     {
-        System.out.printf("\nRunning %s\nConnecting %s to server\nPlaying %s\n", this.getName(), this.getName(), this.getName());
-    }
-    @Override
-    public void play()
-    {
-        System.out.printf("\nConnecting %s to server\nPlaying %s\n",this.getName() , this.getName());
+        System.out.printf("\nRunning %s", this.getName());
+        connect();
+
     }
 }
